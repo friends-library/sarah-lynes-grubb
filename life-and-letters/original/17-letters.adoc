@@ -1,13 +1,13 @@
 == Chapter 16. Letters from 1834
 
 [.letter-heading]
-From Sarah Grubb To John Wilber
+From Sarah Grubb To John Wilbur
 
 [.signed-section-context-open]
 Lexden, near Colchester, 20th, of 1st mo., 1834.
 
 [.salutation]
-Mr Dear And Valued Friend,
+My Dear And Valued Friend,
 
 The only letter I ever received from thee bears date 8th mo., 22nd, 1833.
 I have perused it repeatedly, and, I think, as often been comforted,
@@ -333,7 +333,7 @@ Great want of unity is apparent.
 We who do not profess to see further than our first Friends did,
 and who consider that the boast of greater light
 on gospel truth than they were to speak of,
-is not safe, I say, we are styled "`ignorant,`" "`prejudiced, and "`uncharitable.`"
+is not safe, I say, we are styled "`ignorant,`" "`prejudiced,`" and "`uncharitable.`"
 But is not the straitness in that which thinketh it knoweth
 anything without the Spirit that searcheth all things,
 even the deep things of God?
@@ -465,7 +465,7 @@ Sarah Grubb.
 To one of her Children.
 
 [.signed-section-context-open]
-Stock Newington, Fifth Month 29th, 1834
+Stoke Newington, Fifth Month 29th, 1834.
 
 [.salutation]
 My Dear +++_______+++,
@@ -798,7 +798,7 @@ nor for the destruction that wasteth at noon-day.`"
 Many rather gay Friends seem glad to shake hands with me,
 although despised by some who make a very high profession as Friends.
 I think of being at the General Meeting at Hereford,
-and have obtained credentials from the Monthly Meeting yesterday,
+and have obtained credentials from the Monthly Meeting yesterday.
 
 [.letter-heading]
 To +++_______+++.

@@ -143,7 +143,7 @@ To +++_______+++.
 [.signed-section-context-open]
 Chelmsford, Twelfth Month 25th, 1825.
 
-[.signed-section-signature]
+[.salutation]
 My Dear Friend,
 
 It is gratifying to me to be assured of thy continued affectionate remembrance,
@@ -781,7 +781,7 @@ then my heart failed me, and I quite gave up leaving him,
 but did not feel lightened by it; and what is remarkable,
 when it became too late for me to set forward, he grew better,
 and has been pretty well ever since.
-Thus, I said to myself, "`Oh! thou of little faith "`--indeed, my dear friend,
+Thus, I said to myself, "`Oh! thou of little faith`"--indeed, my dear friend,
 the little grain of this virtue which may be in my possession, has,
 in a particular manner, been tried of late.
 Yet thanks be unto Him who giveth the victory, when I have gone forward,
@@ -823,7 +823,7 @@ soul as innocent and resigned to the Divine will,
 as my friend; yet who knows but we may meet by and by where,
 instead of fighting with the enemies of our souls,
 all is triumph and joy in Him who said to His disciples, "`Be of good cheer,
-I have overcome the world?`"
+I have overcome the world`"?
 Even so, my endeared friend.
 Farewell.
 

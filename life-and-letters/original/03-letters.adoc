@@ -3,7 +3,7 @@
 [.letter-heading]
 To Sarah Grubb.^
 footnote:[When young,
-Sarah Lynes Grubb was governess in the home of woman whose name was also Sarah Grubb.
+Sarah Lynes Grubb was governess in the home of a woman whose name was also Sarah Grubb.
 This letter, and several following, were written by young Sarah Lynes +++[+++later Grubb+++]+++
 to her mistress by the same name.
 There is a third Sarah Grubb (mentioned below in her letter
@@ -189,7 +189,7 @@ My Beloved Friend,
 
 Although very poorly qualified, I am desirous to comply with thy request;
 and may tell thee we got home safe about four o`'clock on third day evening,
-and stayed to the sitting at Suir Islaud, which was an awful humbling time to me,
+and stayed to the sitting at Suir Island, which was an awful humbling time to me,
 and I believe to more.
 J+++.+++ W. was there; he appeared in testimony and supplication.
 Also S. S. said, I think, these words, "`The almost continual cry of my heart,
